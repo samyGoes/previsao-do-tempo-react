@@ -3,14 +3,11 @@
     display: flex;
     flex-direction: column;
     grid-column: span 4;
-    gap: 1rem;
 }
 
-h2
+#container-pd h2
 {
-    font-family: "DM Sans", sans-serif;
-    color: hsl(0, 0%, 100%);
-    margin-top: 1.4rem;
+    margin: 1.4rem 0 1rem 0;
 }
 
 #cards
@@ -22,7 +19,39 @@ h2
     height: 100%;
 }
 
-#card-pd 
+.item.card-pd 
 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     flex-grow: 1;
+    color: hsl(0, 0%, 100%);
+    font-family: "DM Sans", sans-serif;
+    padding: .8rem .5rem !important;
+    height: 100%;
+}
+
+.box-dia-icon
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .6rem;
+}
+
+
+.box-dia-icon img
+{
+    height: 2.6rem;
+}
+
+.box-temp-max-min
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.box-temp-max-min p
+{
+    font-size: .7rem;
 }

@@ -1,4 +1,21 @@
-#card-info
+.item.card-info
 {
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
     grid-row: 2;
+    font-family: "DM Sans", sans-serif;
+    padding: .8rem !important;
+}
+
+.item.card-info h3
+{
+    font-weight: 400;
+}
+
+.item.card-info p
+{
+    color: hsl(0, 0%, 100%);
+    font-weight: 300;
+    font-size: 1.1rem;
 }

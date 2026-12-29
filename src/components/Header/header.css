@@ -5,3 +5,38 @@ header
     padding: 3rem 5rem;
     justify-content: space-between;
 }
+
+#box-btn
+{
+    position: relative;
+}
+
+#box-btn button
+{
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    background-color: hsl(244, 27%, 20%);
+    border-radius: 5px;
+    padding: .5rem;
+
+    color: hsl(252, 6%, 84%);
+    font-weight: 300;
+    font-size: .7rem;
+}
+
+#seta-drop-down
+{
+    margin-top: 2px;
+}
+
+#drop-down
+{
+    display: none;
+    position: absolute;
+    top: 2.5rem;
+    right: 0;
+    padding: 3rem;
+    background-color: hsl(244, 27%, 20%);
+    border-radius: 8px;
+}

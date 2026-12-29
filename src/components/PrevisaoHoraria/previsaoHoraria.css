@@ -2,5 +2,66 @@
 {
     grid-column: 5;
     grid-row: 1 / 4;
-    padding: 2rem;
+    padding: 1rem !important;
+}
+
+#box-titulo-select
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#box-titulo-select select
+{
+    background-color: #3D3B5E;
+    color: hsl(252, 6%, 84%);
+    font-weight: 300;
+    font-size: .7rem;
+    border-radius: 5px;
+    padding: .5rem;
+}
+
+#box-cards-ph
+{
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+    height: 93%;
+    margin-top: .7rem;
+}
+
+.card-ph
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    padding: 0 .5rem;
+    flex-grow: 1;
+    background-color: #312F4B;
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+}
+
+.box-icon-h
+{
+    display: flex;
+    align-items: center;
+    gap: .2rem;
+}
+
+.box-icon-h p 
+{
+    font-size: .8rem;
+}
+
+.box-icon-h img
+{
+    height: 2.2rem;
+}
+
+.card-ph-temp
+{
+    font-size: .7rem;
 }
