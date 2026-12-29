@@ -1,6 +1,9 @@
 import './App.css'
 import Header from './components/Header/Header'
 import Form from './components/Form/Form'
+import PrevisaoHoraria from './components/PrevisaoHoraria/PrevisaoHoraria'
+import CardInfo from './components/CardInfo/CardInfo'
+import PrevisaoDiaria from './components/PrevisaoDiaria/PrevisaoDiaria'
 
 function App() {
   return (
@@ -11,23 +14,15 @@ function App() {
         <h1> How's the sky looking today?</h1>
         <Form />
 
-        <div className="wrapper">
-          <div className="box a">a</div>
-          <div className="box b">b</div>
-          <div className="box c">c</div>
-          <div className="box d">d</div>
-          <div className="box e">e</div>
-          <div className="box f">f</div>
+        <div id='dashboard'>
+          <div className='item' id='info-geral'>a</div>
+          <PrevisaoHoraria />
+          <CardInfo />
+          <CardInfo />
+          <CardInfo />
+          <CardInfo />
 
-          <div className="box g">
-            <div className="itens"></div>
-            <div className="itens"></div>
-            <div className="itens"></div>
-            <div className="itens"></div>
-            <div className="itens"></div>
-            <div className="itens"></div>
-            <div className="itens"></div>
-          </div>
+          <PrevisaoDiaria />
         </div>
       </section>
       

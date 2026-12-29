@@ -1,6 +1,6 @@
 header
 {
-    width: 100vw;
+    width: 100%;
     display: flex;
     padding: 3rem 5rem;
     justify-content: space-between;

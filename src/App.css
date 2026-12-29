@@ -3,7 +3,6 @@ section
     width: 100%;
     display: flex;
     flex-direction: column;
-    align-items: center;
 }
 
 h1
@@ -11,57 +10,30 @@ h1
     color: hsl(0, 0%, 100%);
     font-family: "Bricolage Grotesque", sans-serif;
     font-size: 2.3rem;
+    align-self: center;
 }
 
-
-.wrapper {
-    display: grid;
-    gap: .7rem;
+#dashboard
+{
+  display: grid;
+  grid-template-columns: repeat(5, 4fr);
+  grid-template-rows: 4fr 2fr 4fr;
+  gap: .7rem;
+  margin: 0 4rem 3.5rem 4rem;
 }
 
-.box { background-color: #b4abab; padding: 1rem;}
+.item
+{
+  background-color: hsl(244, 27%, 20%);
+  padding: 2rem;
+  border-radius: 10px;
+}
 
-.box.a{
+#info-geral
+{
   grid-column: span 4;
 }
-.box.b{
-    grid-column: 5;
-    grid-row: 1 / 4;
-}
 
-.box.c{
-  grid-column: 1;
-  grid-row: 2;
-}
-
-.box.d{
-  grid-column: 2;
-  grid-row: 2;
-}
-
-.box.e{
-  grid-column: 3;
-  grid-row: 2;
-}
-
-.box.f{
-  grid-column: 4;
-  grid-row: 2;
-}
-
-.box.g{
-    display: flex;
-    gap: .3rem;
-    grid-column: span 4;
-    grid-row: 3;
-}
-
-.itens
-{
-    background-color: rgb(59, 59, 59);
-    height: 2rem;
-    width: 2rem;
-}
 
 /*
 https://coolors.co/03012d-272541-312f4b-3d3b5e-aeaeb7-d5d4d9-ffffff-ff7c0a-4455da-2d1c9c

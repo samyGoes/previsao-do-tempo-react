@@ -1,0 +1,28 @@
+#container-pd
+{
+    display: flex;
+    flex-direction: column;
+    grid-column: span 4;
+    gap: 1rem;
+}
+
+h2
+{
+    font-family: "DM Sans", sans-serif;
+    color: hsl(0, 0%, 100%);
+    margin-top: 1.4rem;
+}
+
+#cards
+{
+    display: flex;
+    align-items: flex-end;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+#card-pd 
+{
+    flex-grow: 1;
+}
