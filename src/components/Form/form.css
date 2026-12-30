@@ -1,11 +1,11 @@
-form
+#form-pesquisa
 {
     display: flex;
     gap: .7rem;
     margin: 3rem 0 2rem 0;
 }
 
-input
+#form-pesquisa input
 {
     background-color: hsl(244, 27%, 20%);
     font-family: "DM Sans", sans-serif;
@@ -14,7 +14,7 @@ input
     width: 18rem;
 }
 
-input::placeholder
+#form-pesquisa input::placeholder
 {
     color: hsl(240, 6%, 70%);
 }

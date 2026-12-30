@@ -4,6 +4,7 @@ header
     display: flex;
     padding: 3rem 5rem;
     justify-content: space-between;
+    font-family: "DM Sans", sans-serif;
 }
 
 #box-btn
@@ -19,6 +20,7 @@ header
     background-color: hsl(244, 27%, 20%);
     border-radius: 5px;
     padding: .5rem;
+    cursor: pointer;
 
     color: hsl(252, 6%, 84%);
     font-weight: 300;
@@ -33,10 +35,33 @@ header
 #drop-down
 {
     display: none;
+    flex-direction: column;
     position: absolute;
+    padding: .7rem;
     top: 2.5rem;
     right: 0;
-    padding: 3rem;
+    width: 10rem;
     background-color: hsl(244, 27%, 20%);
     border-radius: 8px;
+}
+
+.box-radio-btn
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: .4rem;
+}
+
+#drop-down label
+{
+    color: hsl(252, 6%, 84%);
+    font-weight: 500;
+    font-size: .8rem;  
+}
+
+.box-radio-btn input
+{
+    cursor: pointer;
 }

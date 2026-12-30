@@ -65,3 +65,13 @@
 {
     font-size: .7rem;
 }
+
+
+@media (max-width: 833px) 
+{
+    #previsao-horaria
+    {
+        grid-column: span 4;
+        grid-row: 4;
+    }
+}
